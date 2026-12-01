@@ -1,0 +1,8 @@
+# Example 01 (direct file reading)
+huggingface_hub
+pyarrow
+numpy
+
+# Examples 02 and 03 (LeRobot v3.0 datasets)
+lerobot
+opencv-python
